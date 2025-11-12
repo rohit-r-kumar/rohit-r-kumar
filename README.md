@@ -9,4 +9,5 @@ Welcome to my GitHub profile! I’m a Full Stack Developer passionate about buil
 📦 Advocate of clean code, modular design, and scalable architectures for long-term maintainability.
 
 💻 Technologies I Work With:
-React • Next.js • Redux • Tailwind CSS • Express.js • NestJS • Node.js • GraphQL • JavaScript • TypeScript • Context API • Redux
+
+React • Next.js • Redux • Tailwind CSS • Express.js • NestJS • Node.js • GraphQL • JavaScript • TypeScript • Context API • Redux • Material-UI • AWS Lambda • Express
